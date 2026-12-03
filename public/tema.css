@@ -222,4 +222,23 @@ body {
 /* Hormati pengguna yang mematikan animasi */
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
+
+/* ===== KARTU SOSMED ===== */
+.judul-sosmed { color: var(--navy); font-weight: 700; font-size: 1.2rem; margin-bottom: 22px; }
+.kartu-sosmed {
+    display: flex; align-items: center; gap: 16px; padding: 18px 20px; margin-bottom: 16px;
+    border-radius: 16px; background: var(--lembut); color: var(--navy); text-decoration: none;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+.kartu-sosmed:last-child { margin-bottom: 0; }
+.kartu-sosmed:hover { transform: translateY(-6px); box-shadow: 0 14px 28px rgba(30, 58, 95, 0.15); background: #fff; color: var(--navy); }
+.kartu-sosmed:active { transform: scale(0.97); }
+.kartu-sosmed strong { display: block; }
+.kartu-sosmed span { color: #5b6b7b; font-size: 0.9rem; }
+.ikon-sosmed {
+    flex: 0 0 54px; height: 54px; border-radius: 14px; display: grid; place-items: center;
+    color: #fff; font-size: 1.6rem;
+}
+.ikon-sosmed.ig { background: linear-gradient(45deg, #f09433, #dc2743, #bc1888); }
+.ikon-sosmed.gh { background: #24292f; }
 }
